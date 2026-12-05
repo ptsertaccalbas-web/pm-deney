@@ -1239,3 +1239,4 @@ date,run_ts_utc,market_id,p_hat,market_price_yes,model,grounding,rationale,note
 2026-12-02,2026-12-02T00:34:51+00:00,3501951,,0.0005,gemini-3.8-flash,0,,HATA HTTPError: HTTP Error 503: Service Unavailable
 2026-12-03,2026-12-03T05:46:09+00:00,3501951,,0.0005,gemini-3.8-flash,0,,HATA HTTPError: HTTP Error 503: Service Unavailable
 2026-12-04,2026-12-04T06:28:15+00:00,3501951,,0.0005,gemini-3.8-flash,0,,HATA TimeoutError: The read operation timed out
+2026-12-05,2026-12-05T14:48:26+00:00,3501951,,0.0005,gemini-3.8-flash,0,,HATA TimeoutError: The read operation timed out
