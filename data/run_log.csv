@@ -190,3 +190,5 @@ run_ts_utc,status,rows,skipped,note
 2026-12-07T17:42:35+00:00,HATA,0,1,predict: snapshot_err=0 open=1 model=gemini-3.8-flash grounding=0
 2026-12-08T17:19:00+00:00,OK,100,0,
 2026-12-08T17:19:00+00:00,HATA,0,1,predict: snapshot_err=0 open=1 model=gemini-3.8-flash grounding=0
+2026-12-09T19:31:21+00:00,OK,100,0,
+2026-12-09T19:31:22+00:00,OK,0,0,predict: snapshot_err=0 open=0 model=gemini-3.8-flash grounding=0
